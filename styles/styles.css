@@ -1,0 +1,129 @@
+.BoxContainer {
+    height: 100px;
+    color: black;
+    display: flex;
+    align-items: center;
+}
+
+.Box {
+    width: 100%;
+    height: 100px;
+    border: 1px solid rgb(0, 0, 0);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+
+}
+
+
+#menu {
+    border: 1px solid black;
+    list-style: none;
+    padding: 0;
+    /* margin: 0; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+}
+
+#menu li {
+    text-decoration: none;
+}
+
+
+#menu li:first-child {
+    margin-right: auto; 
+}
+#menu li a {
+    text-decoration: none;
+    color: rgb(23, 49, 134);
+    font-weight: 600;
+    padding: 8px 12px;
+    display: block;
+ 
+}
+
+#menu li a:hover {
+    background-color: #ddd;
+}
+
+#main{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+#sidebar{
+    border: solid 1px black; 
+    text-align: center;
+    width: 25%;
+    height: 435px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  font-weight: bold;
+}
+
+#contentimg{
+    width: 80%;
+    height: 100%;
+    border: solid 1px black; 
+    margin-left: 10px;
+  flex-direction: column;
+   align-items: flex-start;
+     align-items: center;
+}
+
+#footer{
+   border: solid 2px black; 
+   text-align: center;
+   width: 100%;
+   height: 100px;
+   margin-top: 10px;
+vertical-align: baseline;
+    
+}
+
+#img1{
+    border: solid 2px black;
+    margin: 5px;
+    width: 550px;
+    height: 250px;
+    
+}
+
+#img2{
+    border: solid 2px black;
+    margin: 5px;
+      width:550px;
+    height: 250px;
+   
+}
+#img3{
+    border: solid 2px black;
+    margin: 5px;
+      width: 550px;
+    height: 250px;
+
+}
+#img4{
+    border: solid 2px black;
+    margin: 5px;
+      width: 550px;
+    height: 150px;
+}
+#img5{
+    border: solid 2px black;
+    margin: 5px;
+      width:550px;
+    height: 150px;
+}
+#img6{
+    border: solid 2px black;
+    margin: 5px;
+      width: 550px;
+    height: 150px;
+}
